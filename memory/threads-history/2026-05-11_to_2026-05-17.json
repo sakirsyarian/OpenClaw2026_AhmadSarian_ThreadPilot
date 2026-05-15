@@ -1,0 +1,964 @@
+{
+  "weekStart": "2026-05-11",
+  "weekEnd": "2026-05-17",
+  "posts": [
+    {
+      "timestamp": "2026-05-11 00:57 WIB",
+      "theme": "green flag kandidat soal mampu memilih fokus dan menghentikan inisiatif yang tidak efektif",
+      "angle": "kandidat yang kuat tidak hanya bercerita pernah menangani banyak hal, tetapi juga bisa menjelaskan keputusan melepas, mendelegasikan, menurunkan scope, atau menghentikan inisiatif berdasarkan impact dan prioritas",
+      "hook": "Green flag kecil dari kandidat yang sering kebaca kuat:\n\ndia gak cuma cerita \"pernah handle banyak hal\".",
+      "keywords": [
+        "green flag",
+        "recruiter POV",
+        "prioritas kerja",
+        "decision making",
+        "fokus kerja",
+        "impact"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a00c710451c0111bc7ba160"
+    },
+    {
+      "timestamp": "2026-05-11 02:57 WIB",
+      "theme": "mini story kantor soal kata urgent tanpa konteks prioritas",
+      "angle": "kata urgent tidak cukup jika tidak disertai alasan, konsekuensi, waktu, dan dependensi; urgensi yang jelas membantu tim menentukan prioritas dan risiko, sementara semua yang disebut urgent justru membuat tim kebal terhadap sinyal darurat",
+      "hook": "Mini story kantor:\n\nJam 09.03, ada chat masuk:\n\"Ini urgent ya, tolong dibantu hari ini.\"\n\nMasalahnya: semua orang di kantor juga punya versi urgent masing-masing.",
+      "keywords": [
+        "mini story",
+        "urgent",
+        "prioritas kerja",
+        "komunikasi tim",
+        "deadline",
+        "realita kantor"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a00e32f451c0111bc7cff54"
+    },
+    {
+      "timestamp": "2026-05-11 04:57 WIB",
+      "theme": "skrip kalimat performance review soal kontribusi yang terlalu kabur",
+      "angle": "jawaban seperti 'selalu bantu apa aja' terdengar rajin tetapi sulit dinilai; kontribusi perlu dikemas sebagai problem, aksi, impact, dan scope berikutnya agar HR/manager bisa membaca value secara objektif",
+      "hook": "Mini-dialog performance review:\n\nManager: \"Menurut kamu, kontribusi paling besar tahun ini apa?\"\n\nKaryawan: \"Ya... saya kan selalu bantu apa aja, Kak.\"\n\nJawaban ini kedengeran rajin. Tapi sering gak cukup kuat.",
+      "keywords": [
+        "skrip kalimat",
+        "performance review",
+        "kontribusi kerja",
+        "HR POV",
+        "impact",
+        "career progression"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a00ff5f451c0111bc7e49e8"
+    },
+    {
+      "timestamp": "2026-05-11 06:57 WIB",
+      "theme": "unpopular opinion soal CV yang terlalu steril seperti jobdesc",
+      "angle": "CV yang terlalu rapi tetapi hanya berisi jobdesc generik membuat recruiter sulit membaca jejak keputusan kerja; CV lebih kuat saat menunjukkan problem, pilihan, trade-off, dan hasil yang spesifik sebagai sidik jari pengalaman kandidat",
+      "hook": "Unpopular opinion:\n\nCV yang terlalu rapi kadang justru bikin recruiter curiga.\n\nBukan karena desainnya bagus. Tapi karena isinya terlalu mulus sampai gak ada jejak keputusan kerja di dalamnya.",
+      "keywords": [
+        "unpopular opinion",
+        "CV",
+        "recruiter POV",
+        "job search",
+        "jobdesc generik",
+        "career storytelling"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a011b71451c0111bc7fc9c5"
+    },
+    {
+      "timestamp": "2026-05-11 08:57 WIB",
+      "theme": "kesalahan kecil yang bikin bottleneck soal janji nanti dikabarin",
+      "angle": "kalimat 'nanti gue kabarin kalau ada update' terdengar sopan tetapi sering menciptakan bottleneck sunyi karena tidak memberi titik cek, timeline, atau jalur eskalasi; update profesional tetap memberi pegangan meski jawaban belum ada",
+      "hook": "Observasi kantor yang sering kejadian:\n\nOrang yang paling sering bilang,\n\"Nanti gue kabarin kalau ada update,\"\nsering justru jadi sumber bottleneck paling sunyi.",
+      "keywords": [
+        "kesalahan kecil",
+        "bottleneck kerja",
+        "status update",
+        "timeline",
+        "eskalasi",
+        "komunikasi tim"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a013794ad15775912bca4c1"
+    },
+    {
+      "timestamp": "2026-05-11 10:57 WIB",
+      "theme": "workplace myth vs reality soal selalu terlihat bisa menjawab semua hal",
+      "angle": "di kantor, terlihat cepat menjawab tidak selalu berarti matang; profesional yang dipercaya mampu membedakan fakta, asumsi, dugaan awal, dan hal yang masih perlu dicek sehingga tim tidak salah arah karena keyakinan yang terlalu cepat",
+      "hook": "Mitos kantor:\n\n\"Kalau mau cepat naik, harus selalu kelihatan bisa jawab semua hal.\"\n\nRealitanya, orang yang terlalu cepat menjawab kadang justru bikin tim salah arah lebih cepat.",
+      "keywords": [
+        "workplace myth vs reality",
+        "decision making",
+        "asumsi kerja",
+        "kepercayaan kerja",
+        "komunikasi tim",
+        "mindset kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a0153b5ad15775912be8be2"
+    },
+    {
+      "timestamp": "2026-05-11 12:57 WIB",
+      "theme": "perbandingan 2 tipe karyawan saat menerima kerjaan baru yang belum pernah dipegang",
+      "angle": "perbedaan level terlihat dari cara seseorang menerima task baru; bukan sekadar cepat bilang siap, tetapi mampu mengunci output, standar, batas salah, deadline, dan titik draft awal agar tidak salah arah setelah waktu habis",
+      "hook": "2 tipe karyawan saat dikasih kerjaan yang belum pernah dia pegang.\n\nTipe 1:\n\"Siap, Kak.\"\nLalu menghilang 2 hari.\n\nTipe 2:\n\"Siap. Aku mapping dulu ya: output akhirnya apa, contoh yang dianggap bagus ada gak, dan batas salahnya di mana?\"",
+      "keywords": [
+        "2 tipe karyawan",
+        "task baru",
+        "brief kerja",
+        "bertanya di awal",
+        "standar kerja",
+        "reputasi kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a016fe0ad15775912c08647"
+    },
+    {
+      "timestamp": "2026-05-11 14:57 WIB",
+      "theme": "HR spill soal jawaban interview yang terlalu aman tanpa masalah kerja yang jelas",
+      "angle": "jawaban interview yang sopan dan lancar tetap bisa kurang kuat jika tidak menunjukkan masalah kerja yang pernah dipegang; recruiter lebih mudah membaca level kandidat saat cerita memuat konflik kerja, tindakan, dan perubahan yang dihasilkan",
+      "hook": "HR spill dikit.\n\nAda kandidat yang jawab interview dengan sangat sopan, lancar, dan aman.\n\nTapi setelah selesai, catatan recruiternya cuma satu:\n\"Orangnya baik, tapi belum kebaca pegang masalah apa.\"",
+      "keywords": [
+        "HR spill",
+        "interview",
+        "recruiter POV",
+        "cerita kerja",
+        "problem solving",
+        "jawaban aman"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a018c02ad15775912c27098"
+    },
+    {
+      "timestamp": "2026-05-11 16:57 WIB",
+      "theme": "tough-love checklist soal kerjaan yang tidak kelihatan karena tidak punya jejak",
+      "angle": "perasaan kerja tidak dihargai perlu dicek dari apakah kontribusi punya bentuk yang bisa dilihat: before-after, dokumentasi keputusan, aset yang bisa dipakai ulang, dan update hasil; value yang tidak diberi jejak sering kalah oleh kerja yang lebih mudah dibaca",
+      "hook": "Tough-love checklist:\n\nKalau lo sering merasa \"kerjaan gue gak kelihatan\", jangan buru-buru menyimpulkan orang kantor gak menghargai lo.\n\nCek dulu: jangan-jangan kerjaan lo memang belum punya jejak yang bisa dilihat.",
+      "keywords": [
+        "tough-love checklist",
+        "visibilitas kerja",
+        "jejak kontribusi",
+        "dokumentasi kerja",
+        "before-after",
+        "career progression"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a01a827ad15775912c46d8b"
+    },
+    {
+      "timestamp": "2026-05-11 18:57 WIB",
+      "theme": "red flag kecil soal respons defensif saat brief kerja berubah",
+      "angle": "perubahan brief memang melelahkan, tetapi respons pertama yang defensif membuat tim sulit bergerak; profesional yang matang menanyakan alasan perubahan, dampak ke scope/deadline/prioritas, dan menyampaikan trade-off dengan tenang",
+      "hook": "Red flag kecil di kantor:\n\norang yang tiap kali ada perubahan brief langsung bilang,\n\"Lah, kok berubah lagi?\"\nsebelum sempat nanya alasan perubahannya.",
+      "keywords": [
+        "red flag kerja",
+        "perubahan brief",
+        "adaptasi kerja",
+        "trade-off",
+        "komunikasi tim",
+        "scope kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a01c432ad15775912c65713"
+    },
+    {
+      "timestamp": "2026-05-11 20:57 WIB",
+      "theme": "listicle tajam soal alasan manager ragu memberi akses ke project lebih besar",
+      "angle": "akses ke project lebih besar tidak hanya ditentukan oleh kepintaran, tetapi oleh kemampuan mengurangi risiko kecil: mengangkat masalah sebelum meledak, menutup ekor operasional, memetakan langkah awal, menjaga emosi kerja, dan memberi ringkasan yang mudah dibaca",
+      "hook": "List tajam:\n\n5 hal yang bikin manager mikir dua kali sebelum ngasih lo akses ke project yang lebih besar.\n\nBukan karena lo gak pintar. Tapi karena risiko kecil lo masih sering bocor.",
+      "keywords": [
+        "listicle tajam",
+        "project besar",
+        "risiko kerja",
+        "manager POV",
+        "scope kerja",
+        "career progression"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a01e054ad15775912c87cdb"
+    },
+    {
+      "timestamp": "2026-05-11 22:57 WIB",
+      "theme": "mini story kantor soal request data mendadak menjelang deadline",
+      "angle": "permintaan data mendadak bisa mengacaukan prioritas tim jika kebutuhan baru muncul terlalu mepet; request profesional menyertakan tujuan, deadline sebenarnya, dan versi minimum yang berguna agar bantuan bisa dinegosiasikan tanpa membakar fokus orang lain",
+      "hook": "Mini story kantor:\n\nJam 17.42, ada orang kirim chat:\n\"Btw, besok pagi aku butuh datanya ya.\"\n\nSatu tim langsung hening.\nKarena semua orang baru tahu kebutuhan itu 18 jam sebelum dipakai.",
+      "keywords": [
+        "mini story",
+        "request data",
+        "deadline mendadak",
+        "komunikasi tim",
+        "prioritas kerja",
+        "kapasitas tim"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a01fc76ad15775912ca510b"
+    },
+    {
+      "timestamp": "2026-05-12 00:57 WIB",
+      "theme": "skrip kalimat interview soal menjelaskan gap di CV tanpa defensif",
+      "angle": "gap karier bukan otomatis masalah jika kandidat bisa menjelaskan konteks, aktivitas selama jeda, dan kesiapan kembali bekerja; recruiter lebih ragu pada cerita gap yang terlalu kosong daripada pada jedanya sendiri",
+      "hook": "Skrip kalimat buat interview, terutama kalau ditanya:\n\n\"Kenapa ada gap di CV kamu?\"\n\nJangan panik dulu. Yang bikin recruiter ragu biasanya bukan gap-nya. Tapi cara kandidat menjelaskannya.",
+      "keywords": [
+        "skrip interview",
+        "gap CV",
+        "career gap",
+        "recruiter POV",
+        "job search",
+        "kesiapan kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a021893ad15775912cbbf42"
+    },
+    {
+      "timestamp": "2026-05-12 02:57 WIB",
+      "theme": "unpopular opinion soal sifat gak enakan yang menghindari percakapan penting",
+      "angle": "gak enakan di kantor tidak selalu berarti empati; jika terlalu sering, ia bisa menjadi cara menghindari percakapan penting tentang timeline, scope, feedback, atau kapasitas sehingga masalah pindah ke belakang",
+      "hook": "Unpopular opinion:\n\nOrang yang paling sering bilang,\n\"Aku gak enakan,\"\ndi kantor kadang bukan sedang menjaga perasaan orang.\n\nKadang dia sedang menghindari percakapan yang perlu terjadi.",
+      "keywords": [
+        "unpopular opinion",
+        "gak enakan",
+        "komunikasi kerja",
+        "percakapan sulit",
+        "timeline",
+        "kapasitas kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a0234b6ad15775912cd1fc5"
+    },
+    {
+      "timestamp": "2026-05-12 04:57 WIB",
+      "theme": "CV yang terlalu berisi jobdesc tanpa jejak value spesifik",
+      "angle": "bullet CV yang hanya memakai “bertanggung jawab untuk” membuat recruiter harus menebak level kandidat; pengalaman lebih kuat saat menunjukkan konteks, problem yang dirapikan, keputusan, dan perubahan hasil meski skalanya kecil",
+      "hook": "Pertanyaan nyelekit buat yang lagi cari kerja:\n\nKalau semua pengalaman di CV kamu dimulai dengan kata \"bertanggung jawab untuk...\", recruiter harus menebak value kamu dari mana?",
+      "keywords": [
+        "CV",
+        "recruiter POV",
+        "jobdesc",
+        "value kandidat",
+        "bullet point CV",
+        "job search"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a0250ddad15775912ce5cf3"
+    },
+    {
+      "timestamp": "2026-05-12 06:57 WIB",
+      "theme": "kesalahan kecil soal keputusan meeting yang tidak meninggalkan alasan tertulis",
+      "angle": "keputusan kerja yang hanya diucapkan membuat tim kehilangan konteks saat dibahas ulang; catatan keputusan perlu memuat pilihan, alasan, trade-off, dan next step agar meeting tidak muter dari nol dan keputusan tetap bisa dibaca saat orangnya tidak ada di room",
+      "hook": "Mini-dialog kantor yang kelihatannya sepele:\n\nA: \"Kita pakai opsi B aja ya.\"\nB: \"Kenapa?\"\nA: \"Soalnya kemarin sudah sempat dibahas.\"\n\nIni bukan alasan. Ini arsip yang belum selesai.",
+      "keywords": [
+        "mini-dialog kantor",
+        "decision log",
+        "meeting",
+        "trade-off",
+        "konteks kerja",
+        "komunikasi tim"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a026cf5ad15775912cfe4c2"
+    },
+    {
+      "timestamp": "2026-05-12 08:57 WIB",
+      "theme": "green flag kandidat yang bisa menjembatani pengalaman mirip saat belum pernah handle task persis",
+      "angle": "recruiter tidak hanya mencari kandidat yang pernah memegang task identik, tetapi yang bisa memetakan pola masalah serupa, mengakui gap dengan jujur, menjelaskan cara berpikir yang transferable, dan menyebut rencana ramp-up untuk konteks baru",
+      "hook": "Green flag kecil di interview:\n\nkandidat yang bisa bilang,\n\"Saya belum pernah handle persis yang itu, tapi saya pernah handle pola masalah yang mirip.\"",
+      "keywords": [
+        "green flag interview",
+        "recruiter POV",
+        "transferable skill",
+        "gap skill",
+        "cara berpikir kandidat",
+        "ramp-up"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a02891dccce634a41f56788"
+    },
+    {
+      "timestamp": "2026-05-12 10:57 WIB",
+      "theme": "workplace myth vs reality soal meeting banyak sebagai tanda koordinasi bagus",
+      "angle": "banyak meeting tidak otomatis berarti koordinasi kuat; sering kali meeting dipakai untuk menggantikan sistem kerja yang belum punya pegangan seperti update tertulis, owner task, dokumentasi status, dan keputusan yang jelas",
+      "hook": "Workplace myth:\n\n\"Kalau meeting makin banyak, berarti koordinasi tim makin bagus.\"\n\nRealitanya: kadang meeting banyak justru tanda sistem kerja belum punya pegangan.",
+      "keywords": [
+        "workplace myth vs reality",
+        "meeting",
+        "koordinasi tim",
+        "sistem kerja",
+        "update tertulis",
+        "owner task"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a02a546ccce634a41f73c2d"
+    },
+    {
+      "timestamp": "2026-05-12 12:57 WIB",
+      "theme": "listicle tajam soal kalimat kecil yang membuat karyawan terlihat belum siap naik level",
+      "angle": "kesiapan naik level terbaca dari kalimat sehari-hari yang menunjukkan judgement, kepastian, dan kemampuan memberi pegangan; beberapa kalimat seperti terserah, harusnya aman, atau nanti kalau sempat membuat orang lain harus menebak status dan cara pikirnya",
+      "hook": "List tajam:\n\n6 kalimat kecil yang sering bikin orang terlihat belum siap naik level, walaupun kerja teknisnya sebenarnya bagus.",
+      "keywords": [
+        "listicle tajam",
+        "kalimat kerja",
+        "naik level",
+        "judgement",
+        "kepastian kerja",
+        "komunikasi profesional"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a02c156ccce634a41f90285"
+    },
+    {
+      "timestamp": "2026-05-12 14:57 WIB",
+      "theme": "unpopular opinion soal klaim detail yang hanya teliti di bagian yang disukai",
+      "angle": "detail di kantor bukan sekadar menemukan typo atau rapi kosmetik; detail yang matang terlihat dari sistem cek yang mencegah risiko kerja seperti data salah, approval kelewat, versi file tertukar, atau keputusan dipakai tanpa konteks",
+      "hook": "Unpopular opinion:\n\nOrang yang paling sering bilang,\n\"Aku orangnya detail,\"\ndi kantor belum tentu benar-benar detail.\n\nKadang dia cuma teliti di bagian yang dia suka.",
+      "keywords": [
+        "unpopular opinion",
+        "detail kerja",
+        "quality control",
+        "risiko kerja",
+        "cara kerja rapi",
+        "profesionalisme"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a02dd99ccce634a41fb1d81"
+    },
+    {
+      "timestamp": "2026-05-12 16:57 WIB",
+      "theme": "mini story kantor soal email terkirim belum berarti loop kerja tertutup",
+      "angle": "aktivitas seperti mengirim email sering disalahartikan sebagai task selesai; kerja profesional perlu menutup loop dengan menjelaskan respons yang dibutuhkan, deadline balasan, owner follow up, dan next step jika belum ada jawaban",
+      "hook": "Mini story kantor:\n\nJam 16.48, seseorang kirim chat:\n\"Aku sudah kirim emailnya ya.\"\n\nLalu semua orang diam.\nKarena ternyata email terkirim bukan berarti kerjaannya sudah bergerak.",
+      "keywords": [
+        "mini story",
+        "follow up",
+        "close the loop",
+        "email kerja",
+        "status kerja",
+        "komunikasi profesional"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a02f9b7ccce634a41fcfcd8"
+    },
+    {
+      "timestamp": "2026-05-12 18:57 WIB",
+      "theme": "HR spill soal jawaban interview suka tantangan yang terlalu umum",
+      "angle": "klaim suka tantangan kurang kuat jika tidak menjelaskan jenis tekanan yang pernah dihadapi; recruiter lebih mudah percaya pada konteks tantangan, langkah pertama yang diambil, dan perubahan hasil daripada kata sifat optimis yang semua kandidat bisa pakai",
+      "hook": "HR spill dikit.\n\nAda kandidat yang jawab interview dengan sangat percaya diri:\n\"Saya tipe orang yang suka tantangan.\"\n\nKalimatnya bagus. Tapi recruiter biasanya belum berhenti di situ.",
+      "keywords": [
+        "HR spill",
+        "interview",
+        "suka tantangan",
+        "recruiter POV",
+        "pola kerja",
+        "jawaban kandidat"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a0315d6ccce634a41fede65"
+    },
+    {
+      "timestamp": "2026-05-12 20:57 WIB",
+      "theme": "perbandingan 2 tipe karyawan saat kerjaannya dikoreksi",
+      "angle": "cara merespons koreksi menunjukkan cara seseorang memproses informasi baru; respons matang tidak langsung defensif, tetapi memahami koreksi, mengecek dampak, merevisi, lalu mengunci sumber miskomunikasi agar masalah tidak berulang",
+      "hook": "2 tipe karyawan saat kerjaannya dikoreksi.\n\nTipe 1:\n\"Iya, tapi kemarin brief-nya begitu.\"\n\nTipe 2:\n\"Oke, berarti yang perlu berubah bagian A dan B ya. Aku revisi, lalu aku cek lagi apakah asumsi awalnya masih dipakai.\"",
+      "keywords": [
+        "2 tipe karyawan",
+        "koreksi kerja",
+        "defensif",
+        "revisi",
+        "miskomunikasi",
+        "cara kerja matang"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a0331f6ccce634a4100eeae"
+    },
+    {
+      "timestamp": "2026-05-12 22:57 WIB",
+      "theme": "tough-love checklist soal hari kerja yang terasa capek tapi tidak meninggalkan output jelas",
+      "angle": "rasa capek tanpa jejak output sering muncul karena hari kerja diisi respons, hal berisik, keputusan yang belum dikunci, pekerjaan yang terus disentuh tanpa ditutup, dan tidak ada status akhir sebelum selesai kerja",
+      "hook": "Tough-love checklist buat yang sering pulang kerja dengan rasa capek, tapi bingung hari itu sebenarnya menghasilkan apa.",
+      "keywords": [
+        "tough-love checklist",
+        "output kerja",
+        "ritme kerja",
+        "reaktif",
+        "status akhir",
+        "produktivitas"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a034e14ccce634a4102c8f5"
+    },
+    {
+      "timestamp": "2026-05-13 00:57 WIB",
+      "theme": "red flag kecil interview saat semua pencapaian memakai kami tanpa menjelaskan bagian saya",
+      "angle": "jawaban pencapaian yang hanya memakai kata kami membuat recruiter sulit membaca kontribusi individu; kandidat tetap bisa mengakui kerja tim sambil memperjelas perannya, apakah di ide, eksekusi, data, koordinasi, problem finding, atau follow up",
+      "hook": "Red flag kecil di interview:\n\nkandidat yang setiap cerita pencapaian selalu tokohnya \"kami\", tapi tidak pernah jelas bagian \"saya\"-nya di mana.",
+      "keywords": [
+        "red flag interview",
+        "recruiter POV",
+        "kontribusi individu",
+        "kerja tim",
+        "cerita pencapaian",
+        "jawaban interview"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a036a35ccce634a410458a7"
+    },
+    {
+      "timestamp": "2026-05-13 02:57 WIB",
+      "theme": "skrip kalimat kerja saat deadline yang sudah disetujui ternyata tidak realistis",
+      "angle": "ketika deadline berisiko meleset, profesional tidak menunggu sampai terlalu dekat; ia memberi sinyal lebih awal dengan fakta, progres yang sudah jalan, opsi trade-off, dan keputusan prioritas yang dibutuhkan agar tim masih punya ruang memilih",
+      "hook": "Skrip kalimat kerja buat momen yang sering canggung:\n\nketika kamu sadar deadline yang sudah kamu iyakan ternyata tidak realistis.",
+      "keywords": [
+        "skrip kalimat kerja",
+        "deadline",
+        "estimasi kerja",
+        "trade-off",
+        "update lebih awal",
+        "komunikasi profesional"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a03863eccce634a4105c236"
+    },
+    {
+      "timestamp": "2026-05-13 04:57 WIB",
+      "theme": "HR/recruiter POV soal CV yang penuh aktivitas tapi tidak meninggalkan pegangan kontribusi",
+      "angle": "CV yang kuat bukan yang paling banyak daftar tugasnya, tetapi yang cepat menunjukkan masalah yang pernah dipegang dan perubahan kecil yang ditinggalkan; recruiter lebih mudah membaca level kandidat dari before-after, efek pekerjaan, dan jejak kontribusi daripada bullet jobdesc generik.",
+      "hook": "Pertanyaan nyelekit buat yang lagi cari kerja:\n\nkalau recruiter cuma punya 12 detik buat baca CV kamu,\nbagian mana yang kamu harap dia ingat?",
+      "keywords": [
+        "recruiter POV",
+        "CV",
+        "job search",
+        "jejak kontribusi",
+        "before-after",
+        "career storytelling"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a03a270ccce634a410747a4"
+    },
+    {
+      "timestamp": "2026-05-13 06:57 WIB",
+      "theme": "mini story kantor soal to-do list panjang yang mencampur prioritas dan noise",
+      "angle": "to-do list panjang sering memberi rasa produktif palsu jika semua item dianggap setara; kerja yang matang membedakan pekerjaan yang membuka jalan orang lain, butuh energi paling jernih, dan administrasi yang bisa diblok, supaya item kecil tidak mengalahkan pekerjaan yang paling menentukan arah.",
+      "hook": "Mini story kantor:\n\nJam 08.51, grup tim mulai rame.\n\nSatu orang nulis:\n\"Aku udah bikin to-do list hari ini. Ada 17 item.\"\n\nYang tidak dia sadari: itu bukan rencana kerja.\nItu baru daftar kecemasan yang diberi bullet point.",
+      "keywords": [
+        "mini story",
+        "to-do list",
+        "prioritas kerja",
+        "noise kerja",
+        "produktivitas",
+        "ritme kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a03be81ccce634a4108df4f"
+    },
+    {
+      "timestamp": "2026-05-13 08:57 WIB",
+      "theme": "workplace myth vs reality soal orang yang paling ramai di grup kerja dianggap paling kolaboratif",
+      "angle": "aktivitas chat dan visibilitas tidak otomatis berarti kolaborasi; kontribusi yang matang terlihat dari kemampuan mengurangi kabut koordinasi, merangkum keputusan, menunjuk PIC, dan membuat percakapan ramai berubah menjadi kerja yang bergerak.",
+      "hook": "Workplace myth:\n\n\"Orang yang paling sering muncul di grup kerja pasti paling kolaboratif.\"\n\nRealitanya: kadang dia cuma paling cepat mengisi ruang, bukan paling membantu kerja bergerak.",
+      "keywords": [
+        "workplace myth vs reality",
+        "kolaborasi",
+        "grup kerja",
+        "komunikasi tim",
+        "koordinasi",
+        "visible vs useful"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a03daadccce634a410a9c2d"
+    },
+    {
+      "timestamp": "2026-05-13 10:57 WIB",
+      "theme": "skrip kalimat kerja soal terserah aku ikut aja yang terlihat sopan tapi memindahkan beban keputusan",
+      "angle": "kalimat “terserah, aku ikut aja” bisa terlihat fleksibel tetapi berisiko membuat tim kehilangan input dari orang yang punya konteks; komunikasi yang lebih matang memberi posisi kecil, alasan, trade-off, atau mengarahkan siapa yang tepat mengambil keputusan.",
+      "hook": "Kalimat yang kelihatannya sopan di kantor,\ntapi sering bikin orang lain susah bergerak:\n\n\"Terserah, aku ikut aja.\"",
+      "keywords": [
+        "skrip kalimat kerja",
+        "terserah",
+        "decision making",
+        "trade-off",
+        "komunikasi profesional",
+        "posisi kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a03f6c0ccce634a410cb050"
+    },
+    {
+      "timestamp": "2026-05-13 12:57 WIB",
+      "theme": "listicle tajam soal sinyal kecil di masa probation yang bikin manager ragu melanjutkan",
+      "angle": "probation bukan ujian harus langsung bisa semuanya, tetapi masa membaca pola kerja: cara belajar, mengunci brief, mencatat, update progres, bertanya saat stuck, dan membangun kepercayaan agar pekerjaan bisa dilepas tanpa dipantau ketat.",
+      "hook": "List tajam:\n\n7 hal kecil yang bikin masa probation terasa \"aman\",\ntapi diam-diam bikin manager ragu melanjutkan.",
+      "keywords": [
+        "listicle tajam",
+        "probation",
+        "manager POV",
+        "orang baru",
+        "pola kerja",
+        "kepercayaan kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a0412e6ccce634a410eaaab"
+    },
+    {
+      "timestamp": "2026-05-13 14:57 WIB",
+      "theme": "red flag kecil interview saat cerita pengalaman sulit selalu menyalahkan pihak lain",
+      "angle": "pengalaman kerja sulit boleh melibatkan atasan, tim, user, atau vendor yang tidak ideal, tetapi recruiter tetap perlu membaca bagian kandidat: konteks, hal di luar kontrol, aksi yang dilakukan, hasil, dan pelajaran; maturity terlihat dari refleksi, bukan sekadar daftar kesalahan orang lain.",
+      "hook": "Red flag kecil di interview:\n\nkandidat yang setiap ditanya pengalaman sulit,\nselalu menjawab dengan cerita tentang orang lain yang bermasalah.",
+      "keywords": [
+        "red flag interview",
+        "recruiter POV",
+        "refleksi kerja",
+        "pengalaman sulit",
+        "konflik kerja",
+        "maturity kandidat"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a042f30ccce634a4110ad2f"
+    },
+    {
+      "timestamp": "2026-05-13 16:57 WIB",
+      "theme": "unpopular opinion soal klaim gercep yang belum tentu bisa diandalkan",
+      "angle": "gercep yang matang bukan sekadar cepat membalas atau eksekusi, tetapi cepat membaca konteks, mengunci output, memberi draft/checkpoint, dan mengurangi pekerjaan ulang orang lain; kecepatan tanpa arah bisa membuat tim harus menebak dan memperbaiki ulang.",
+      "hook": "Unpopular opinion:\n\nKaryawan yang paling sering bilang \"aku orangnya gercep\" belum tentu paling bisa diandalkan.",
+      "keywords": [
+        "unpopular opinion",
+        "gercep",
+        "responsif",
+        "konteks kerja",
+        "efisiensi kerja",
+        "reputasi kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a044b52ccce634a4112aec4"
+    },
+    {
+      "timestamp": "2026-05-13 18:57 WIB",
+      "theme": "mini-dialog kantor soal angka report yang berubah tanpa catatan alasan",
+      "angle": "perubahan angka di report bukan masalah, tetapi tanpa catatan alasan orang lain harus menebak apakah itu koreksi, data tambahan, asumsi baru, atau status sementara; profesionalisme terlihat dari jejak perubahan yang membuat keputusan tetap bisa dipercaya.",
+      "hook": "Mini-dialog kantor:\n\nAtasan: \"Kenapa angka di report ini berubah dari versi kemarin?\"\n\nTim: \"Oh, itu aku update tadi pagi.\"\n\nAtasan: \"Update karena apa?\"\n\nTim: \"Hmm... kayaknya ada data baru deh.\"",
+      "keywords": [
+        "mini-dialog",
+        "report kerja",
+        "data berubah",
+        "catatan perubahan",
+        "decision making",
+        "kerja rapi"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a046753ccce634a4114a153"
+    },
+    {
+      "timestamp": "2026-05-13 20:57 WIB",
+      "theme": "perbandingan 2 tipe karyawan saat menerima feedback yang cara penyampaiannya kurang enak",
+      "angle": "cara feedback yang buruk tetap boleh dibahas, tetapi isi feedback yang valid tidak otomatis harus dibuang; kedewasaan kerja terlihat dari kemampuan memisahkan masalah cara penyampaian dan data perbaikan yang bisa dipakai.",
+      "hook": "2 tipe karyawan saat dikasih feedback yang kalimatnya kurang enak didengar.\n\nTipe 1:\n\"Iya, tapi cara ngomongnya dia juga salah.\"\n\nTipe 2:\n\"Cara ngomongnya memang kurang enak. Tapi aku pisahin dulu: ada bagian feedback yang valid gak?\"",
+      "keywords": [
+        "2 tipe karyawan",
+        "feedback",
+        "emosi profesional",
+        "cara menerima kritik",
+        "maturity kerja",
+        "evaluasi diri"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a04837bccce634a411681c3"
+    },
+    {
+      "timestamp": "2026-05-13 22:57 WIB",
+      "theme": "tough-love checklist soal karier terasa stuck karena belum mengaudit kalender kerja",
+      "angle": "karier yang terasa stuck kadang bukan karena kurang ambisi, tetapi karena energi terbaik habis untuk respons, gangguan, kerja ulang, dan hal berisik; audit kalender membantu melihat apakah waktu kerja membangun value yang bisa dibaca atau hanya menampung request kecil.",
+      "hook": "Tough-love checklist buat yang merasa kariernya \"stuck\",\ntapi sebenarnya belum pernah mengaudit kalender kerjanya sendiri.",
+      "keywords": [
+        "tough-love checklist",
+        "karier stuck",
+        "audit kalender",
+        "value kerja",
+        "kerja ulang",
+        "produktivitas"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a049f97ccce634a41186b6d"
+    },
+    {
+      "timestamp": "2026-05-14 00:57 WIB",
+      "theme": "HR spill soal portofolio bagus tetapi proses berpikir kandidat terlalu tipis saat dijelaskan",
+      "angle": "portofolio menunjukkan output, tetapi proses menunjukkan judgement; kandidat lebih kuat saat bisa menjelaskan keputusan, opsi yang tidak dipilih, constraint, user, data, dan trade-off di balik hasil kerja, bukan hanya membawa link atau hasil akhir yang rapi.",
+      "hook": "HR spill dikit.\n\nAda kandidat yang portofolionya bagus,\nhasil kerjanya kelihatan rapi,\ntapi begitu ditanya prosesnya, jawabannya terlalu tipis.",
+      "keywords": [
+        "HR spill",
+        "portofolio",
+        "interview",
+        "recruiter POV",
+        "judgement",
+        "proses berpikir"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a04bbbcccce634a411a0221"
+    },
+    {
+      "timestamp": "2026-05-14 02:57 WIB",
+      "theme": "kesalahan kecil soal handover yang hanya memberi folder tanpa memindahkan konteks",
+      "angle": "handover bukan sekadar memindahkan file atau link, tetapi memindahkan konteks: file final, status, keputusan terakhir, approval, follow up, risiko, dan opsi backup agar orang berikutnya bisa lanjut tanpa menebak sejarah pekerjaan.",
+      "hook": "Kesalahan kecil yang efeknya sering mahal:\n\nmenganggap handover cukup dengan bilang,\n\"File-nya ada di folder ya.\"",
+      "keywords": [
+        "kesalahan kecil",
+        "handover",
+        "konteks kerja",
+        "folder kerja",
+        "follow up",
+        "kerja rapi"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a04d7d8ccce634a411b603c"
+    },
+    {
+      "timestamp": "2026-05-14 04:57 WIB",
+      "theme": "green flag orang baru yang membaca peta ranjau sebelum membuktikan diri",
+      "angle": "30 hari pertama kerja bukan selalu panggung untuk langsung terlihat pintar; orang baru yang matang membaca konteks tak tertulis, sejarah keputusan, dan medan sensitif sebelum mengusulkan solusi agar idenya tidak nabrak realita tim.",
+      "hook": "Hari pertama di kantor baru, banyak orang sibuk mikir:\n\n\"Gue harus langsung kasih ide besar biar kelihatan capable gak ya?\"\n\nJawaban pendeknya: belum tentu.",
+      "keywords": [
+        "green flag",
+        "orang baru",
+        "adaptasi kerja",
+        "30 hari pertama",
+        "konteks kantor",
+        "realita tim"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a04f412ccce634a411cb1bc"
+    },
+    {
+      "timestamp": "2026-05-14 06:57 WIB",
+      "theme": "kesalahan kecil soal keputusan meeting yang tidak punya alamat tertulis",
+      "angle": "keputusan meeting yang hanya diingat tanpa recap singkat membuat tim membawa tafsir berbeda; profesional yang rapi menutup diskusi dengan keputusan, PIC, deadline, bagian pending, dan next step agar kerja tidak berubah jadi debat ingatan.",
+      "hook": "Catatan kecil buat yang sering ikut meeting:\n\nkalau keputusan penting cuma hidup di kepala orang, jangan kaget kalau minggu depan kerjaan berubah jadi debat ingatan.",
+      "keywords": [
+        "kesalahan kecil",
+        "meeting",
+        "recap keputusan",
+        "PIC",
+        "deadline",
+        "kerja ulang"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a051035ccce634a411e357b"
+    },
+    {
+      "timestamp": "2026-05-14 08:57 WIB",
+      "theme": "skrip interview saat menjelaskan alasan keluar tanpa memakai kata toxic yang kosong",
+      "angle": "pengalaman kerja buruk boleh diceritakan, tetapi kata toxic tanpa konteks membuat recruiter sulit membaca fakta, usaha, kontrol, dan pelajaran kandidat; jawaban yang lebih matang menjelaskan kondisi, dampak, dan preferensi environment tanpa terdengar seperti curhat yang belum selesai.",
+      "hook": "Mini-dialog di interview:\n\nRecruiter: \"Kenapa kamu keluar dari kantor sebelumnya?\"\n\nKandidat: \"Karena lingkungannya toxic banget, Kak.\"\n\nRecruiter: \"Toxic-nya seperti apa?\"\n\nKandidat: \"Ya pokoknya toxic.\"",
+      "keywords": [
+        "skrip interview",
+        "alasan resign",
+        "toxic workplace",
+        "recruiter POV",
+        "profesionalisme",
+        "job search"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a052c3bccce634a41200584"
+    },
+    {
+      "timestamp": "2026-05-14 10:57 WIB",
+      "theme": "unpopular opinion soal promosi dan kemampuan mengurangi beban cek ulang manager",
+      "angle": "promosi tidak selalu jatuh pada orang yang paling terlihat sibuk, tetapi pada orang yang membuat pekerjaan aman dilepas karena blocker, perubahan, risiko, versi final, dan opsi keputusan jelas tanpa harus dicek ulang terus-menerus.",
+      "hook": "Unpopular opinion:\n\nPromosi kadang bukan soal siapa yang paling sering \"sibuk kelihatan\".\n\nKadang justru soal siapa yang paling sedikit bikin manager harus ngecek ulang hal-hal dasar.",
+      "keywords": [
+        "unpopular opinion",
+        "promosi",
+        "manager POV",
+        "beban mental kerja",
+        "risiko kerja",
+        "kepercayaan kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a054857ccce634a4121ea08"
+    },
+    {
+      "timestamp": "2026-05-14 12:57 WIB",
+      "theme": "workplace myth vs reality soal kalimat belum sempat tanpa status kerja",
+      "angle": "mengatakan belum sempat bukan masalah jika disertai progres, hambatan, estimasi, dan opsi; yang melelahkan adalah belum sempat yang kosong karena membuat tim tidak tahu pekerjaan sudah mulai, macet di mana, dan keputusan apa yang dibutuhkan.",
+      "hook": "Workplace myth:\n\n\"Kalau mau kelihatan totalitas, jangan pernah bilang belum sempat.\"\n\nRealitanya: kalimat \"belum sempat\" yang berdiri sendirian sering bikin orang lain tidak tahu harus percaya, bantu, atau panik.",
+      "keywords": [
+        "workplace myth vs reality",
+        "belum sempat",
+        "status kerja",
+        "estimasi",
+        "hambatan kerja",
+        "komunikasi tim"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a056478ccce634a4123ac2f"
+    },
+    {
+      "timestamp": "2026-05-14 14:57 WIB",
+      "theme": "HR POV soal bullet CV yang masih terasa seperti jobdesc bukan pengalaman",
+      "angle": "bullet CV yang dimulai dengan bertanggung jawab sering hanya menyalin jobdesc; CV lebih kuat saat menunjukkan masalah awal, bagian kandidat, perubahan yang dibuat, dan efek kecil yang terasa pada tim atau proses.",
+      "hook": "Pertanyaan nyelekit buat yang lagi apply kerja:\n\nKalau semua bullet di CV kamu diawali kata \"bertanggung jawab untuk...\", recruiter sebenarnya sedang membaca pengalaman, atau cuma membaca jobdesc?",
+      "keywords": [
+        "HR POV",
+        "CV",
+        "jobdesc",
+        "pengalaman kerja",
+        "recruiter POV",
+        "job search"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a05809fccce634a41258ddc"
+    },
+    {
+      "timestamp": "2026-05-14 16:57 WIB",
+      "theme": "mini story kantor soal minta pendapat tanpa pagar konteks",
+      "angle": "meminta pendapat tanpa bagian spesifik, standar penilaian, keputusan yang dibutuhkan, dan deadline membuat pemberi feedback harus menebak arah; bantuan jadi lebih berguna saat permintaan diberi pagar konteks yang jelas.",
+      "hook": "Mini story kantor:\n\nJam 16.48, ada chat masuk:\n\n\"Boleh minta pendapat sebentar?\"\n\nLalu file dikirim.\nTanpa konteks.\nTanpa pertanyaan spesifik.\nTanpa tahu pendapat bagian mana yang dibutuhkan.",
+      "keywords": [
+        "mini story",
+        "minta pendapat",
+        "feedback kerja",
+        "konteks kerja",
+        "second opinion",
+        "komunikasi tim"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a059cbbccce634a41277c5c"
+    },
+    {
+      "timestamp": "2026-05-14 18:57 WIB",
+      "theme": "red flag kecil soal inisiatif yang selalu membuka pekerjaan baru tapi tidak menutup loop lama",
+      "angle": "inisiatif yang matang bukan hanya menambah ide atau project baru, tetapi juga membaca kapasitas, menutup pekerjaan lama, menentukan owner, dan berani menurunkan scope agar tim tidak tenggelam dalam terlalu banyak kemungkinan yang tidak selesai.",
+      "hook": "Red flag kecil saat orang cerita \"gue anaknya inisiatif\":\n\ninisiatifnya selalu menambah pekerjaan baru, tapi jarang menutup pekerjaan lama.",
+      "keywords": [
+        "red flag kerja",
+        "inisiatif",
+        "menutup loop",
+        "kapasitas tim",
+        "scope kerja",
+        "eksekusi"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a05b8dcccce634a4129ad6d"
+    },
+    {
+      "timestamp": "2026-05-14 20:57 WIB",
+      "theme": "tough-love checklist soal sibuk memindahkan pekerjaan tapi tidak menutup output",
+      "angle": "rasa kerja keras bisa menipu jika aktivitas hanya memindahkan chat, meeting, deck, atau task tanpa keputusan dan output selesai; audit harian perlu membedakan hal yang benar-benar selesai, sekadar berubah tempat, dan blocker yang masih menggantung.",
+      "hook": "Tough-love checklist buat yang merasa sudah kerja keras, tapi tiap akhir minggu tetap merasa \"kok gak ada yang selesai?\"",
+      "keywords": [
+        "tough-love checklist",
+        "produktivitas",
+        "menutup loop",
+        "output kerja",
+        "blocker",
+        "prioritas harian"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a05d513ccce634a412bccd8"
+    },
+    {
+      "timestamp": "2026-05-14 22:57 WIB",
+      "theme": "perbandingan 2 tipe karyawan saat menerima target baru di kantor",
+      "angle": "target baru sering terdengar jelas padahal definisi berhasilnya bisa berbeda; karyawan yang matang tidak hanya bilang siap, tetapi mengunci ukuran, angka, deadline, dan prioritas trade-off agar tim tidak bekerja keras ke arah yang salah.",
+      "hook": "2 tipe orang saat dikasih target baru di kantor.\n\nTipe 1:\n\"Siap, kita gas.\"\n\nTipe 2:\n\"Siap. Targetnya apa, ukurannya apa, dan definisi berhasilnya seperti apa?\"",
+      "keywords": [
+        "2 tipe karyawan",
+        "target kerja",
+        "definisi berhasil",
+        "KPI",
+        "prioritas",
+        "komunikasi kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a05f11bccce634a412df462"
+    },
+    {
+      "timestamp": "2026-05-15 00:57 WIB",
+      "theme": "HR spill soal jawaban fleksibel apa aja bisa yang membuat profil kandidat kabur",
+      "angle": "fleksibilitas kandidat bernilai jika tetap menunjukkan kekuatan utama, fase kerja yang paling dikuasai, cara kontribusi, kebutuhan struktur, dan area yang masih perlu support; jawaban apa aja bisa sering membuat recruiter sulit memetakan posisi terbaik kandidat di tim.",
+      "hook": "HR spill dikit.\n\nAda kandidat yang punya pengalaman banyak, tapi pas ditanya:\n\n\"Role kamu paling nyaman di bagian mana?\"\n\njawabannya cuma:\n\"Saya fleksibel, Kak. Apa aja bisa.\"",
+      "keywords": [
+        "HR spill",
+        "interview",
+        "fleksibel",
+        "recruiter POV",
+        "kekuatan kandidat",
+        "job search"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a060d3bccce634a412fa1a9"
+    },
+    {
+      "timestamp": "2026-05-15 02:57 WIB",
+      "theme": "kesalahan kecil soal menyimpan keputusan penting hanya di voice note panjang",
+      "angle": "voice note berguna untuk konteks bernada atau panjang, tetapi keputusan, angka, deadline, dan instruksi penting tetap perlu recap tertulis singkat agar mudah dicari ulang, diteruskan, dan tidak membuat tim menebak detail dari audio.",
+      "hook": "Kesalahan kecil yang sering bikin kerja tim bocor:\n\nmenyimpan konteks penting di voice note 4 menit, lalu berharap semua orang ingat bagian krusialnya.",
+      "keywords": [
+        "kesalahan kecil",
+        "voice note",
+        "recap tertulis",
+        "keputusan kerja",
+        "komunikasi tim",
+        "kerja rapi"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a062946ccce634a413117a4"
+    },
+    {
+      "timestamp": "2026-05-15 04:57 WIB",
+      "theme": "skrip interview soal klaim fast learner yang perlu dibuktikan sebagai pola kerja",
+      "angle": "kalimat 'saya fast learner' terlalu kosong jika berdiri sebagai sifat; kandidat lebih kuat saat menjelaskan hal baru yang dipelajari, kondisi awal, cara memperpendek kurva belajar, dan bukti akhirnya bisa dipercaya pegang sendiri.",
+      "hook": "Kalimat yang sering terdengar bagus di interview, tapi sebenarnya masih kosong:\n\n\"Saya fast learner, Kak.\"\n\nBukan salah. Tapi kalau berhenti di situ, recruiter belum punya bukti apa-apa selain klaim.",
+      "keywords": [
+        "skrip interview",
+        "fast learner",
+        "recruiter POV",
+        "kurva belajar",
+        "bukti kerja",
+        "job search"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a064574ccce634a41327a5d"
+    },
+    {
+      "timestamp": "2026-05-15 06:57 WIB",
+      "theme": "unpopular opinion soal detail-oriented yang bukan cuma hasil terlihat rapi",
+      "angle": "klaim detail-oriented sering berhenti di kerapian visual, padahal ketelitian yang bernilai adalah menjaga konsistensi angka, sumber data, definisi metrik, versi final, dan asumsi agar pekerjaan aman dipakai untuk keputusan.",
+      "hook": "Unpopular opinion:\n\nDi kantor, orang yang paling sering bilang \"aku orangnya detail\" belum tentu paling teliti.\n\nKadang dia cuma paling lama berhenti di bagian yang kelihatan rapi.",
+      "keywords": [
+        "unpopular opinion",
+        "detail-oriented",
+        "ketelitian kerja",
+        "data kerja",
+        "asumsi",
+        "CV interview"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a066177ccce634a41341385"
+    },
+    {
+      "timestamp": "2026-05-15 08:57 WIB",
+      "theme": "mini story kantor soal meminta contoh hasil gagal sebelum mulai project baru",
+      "angle": "orang yang matang tidak hanya meminta contoh output bagus, tetapi juga contoh yang pernah gagal agar paham standar, pagar yang tidak tertulis, sensitivitas stakeholder, dan kesalahan mahal yang tidak perlu diulang.",
+      "hook": "Mini story kantor:\n\nAda orang baru masuk group project.\n\nHari pertama dia gak langsung kirim ide panjang. Dia cuma nanya:\n\n\"Boleh lihat contoh hasil yang kemarin dianggap gagal?\"\n\nSatu pertanyaan kecil, tapi levelnya langsung kebaca.",
+      "keywords": [
+        "mini story",
+        "project baru",
+        "contoh gagal",
+        "standar kerja",
+        "stakeholder",
+        "brief kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a067d99ccce634a4136073d"
+    },
+    {
+      "timestamp": "2026-05-15 10:57 WIB",
+      "theme": "red flag kecil interview saat pengalaman kerja hanya diceritakan sebagai disuruh atasan",
+      "angle": "cerita pengalaman yang berhenti di 'atasan menyuruh' membuat recruiter sulit membaca judgement kandidat; jawaban lebih kuat saat menunjukkan cara menangkap masalah, prioritas, risiko, keputusan kecil, dan perbaikan cara kerja di balik instruksi.",
+      "hook": "Red flag kecil di interview:\n\nKandidat yang setiap cerita kerja selalu dimulai dengan,\n\"Atasan saya nyuruh...\"\n\nLalu berhenti di situ.",
+      "keywords": [
+        "red flag interview",
+        "recruiter POV",
+        "cerita pengalaman",
+        "judgement kerja",
+        "instruksi atasan",
+        "job search"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a0699b9ccce634a4138395b"
+    },
+    {
+      "timestamp": "2026-05-15 12:57 WIB",
+      "theme": "workplace myth vs reality soal kerjaan banyak bukan selalu tanda peran penting",
+      "angle": "volume kerja yang menumpuk di satu orang tidak selalu berarti value tinggi; kadang itu tanda alur tim belum sehat, terlalu banyak hal kecil menjadi bottleneck personal, dan peran justru naik saat sistem dibuat cukup jelas agar tim bisa bergerak tanpa menunggu satu orang.",
+      "hook": "Workplace myth:\n\n\"Kalau kerjaan banyak, berarti peran lo penting.\"\n\nRealitanya: kadang kerjaan banyak bukan tanda dipercaya. Kadang cuma tanda semua hal nyangkut di meja lo karena alurnya belum sehat.",
+      "keywords": [
+        "workplace myth vs reality",
+        "beban kerja",
+        "bottleneck",
+        "alur kerja",
+        "kapasitas tim",
+        "realita kantor"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a06b5d7ccce634a413a4e76"
+    },
+    {
+      "timestamp": "2026-05-15 14:57 WIB",
+      "theme": "listicle tajam soal kalimat kerja yang terdengar sopan tapi membuat keputusan berkabut",
+      "angle": "beberapa kalimat kerja yang tampak aman seperti terserah, nanti coba cek, kayaknya aman, ikut mayoritas, dan seharusnya bisa bisa menghambat orang lain karena tidak memberi preferensi, batas, basis, posisi, atau trade-off yang jelas.",
+      "hook": "List tajam:\n\n5 kalimat kerja yang kelihatannya sopan, tapi diam-diam bikin orang lain susah bergerak.",
+      "keywords": [
+        "listicle tajam",
+        "komunikasi kerja",
+        "kalimat kerja",
+        "clarity",
+        "trade-off",
+        "keputusan kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a06d1fa13820c404c130a59"
+    },
+    {
+      "timestamp": "2026-05-15 16:57 WIB",
+      "theme": "HR spill soal kandidat yang sulit menjelaskan keputusan tidak nyaman",
+      "angle": "di level yang lebih senior, recruiter tidak hanya membaca title atau company, tetapi struktur berpikir saat kandidat menghadapi pilihan yang sama-sama punya harga: constraint, risiko, pihak terdampak, opsi yang dibuang, dan alasan keputusan.",
+      "hook": "HR spill dikit.\n\nAda kandidat yang CV-nya kelihatan \"naik kelas\": title makin bagus, company makin besar.\n\nTapi pas interview, satu hal bikin recruiter ragu:\n\ndia gak bisa jelasin keputusan sulit yang pernah dia ambil.",
+      "keywords": [
+        "HR spill",
+        "interview",
+        "keputusan sulit",
+        "recruiter POV",
+        "struktur berpikir",
+        "senioritas kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a06ee1ccbf965200ba27863"
+    },
+    {
+      "timestamp": "2026-05-15 18:57 WIB",
+      "theme": "tough-love checklist soal instruksi yang terasa jelas padahal belum bisa dipakai orang lain",
+      "angle": "kesalahpahaman kerja tidak selalu karena orang lain tidak mendengar; briefing perlu dicek dari batasan, definisi selesai, versi minimum saat deadline mepet, ekspektasi tersembunyi, dan recap keputusan agar orang bisa bergerak dengan risiko salah tafsir lebih kecil.",
+      "hook": "Tough-love checklist:\n\nKalau kamu sering bilang,\n\"Aku sudah jelasin kok, tapi mereka tetap salah paham,\"\n\ncek dulu: jangan-jangan yang kamu sebut \"jelas\" sebenarnya baru jelas di kepala kamu sendiri.",
+      "keywords": [
+        "tough-love checklist",
+        "briefing kerja",
+        "instruksi kerja",
+        "miskomunikasi",
+        "definisi selesai",
+        "recap kerja"
+      ],
+      "scheduleId": "aba3fe8f-e127-49b1-a674-f587e7860033",
+      "postId": "6a070a37cbf965200ba4d384"
+    },
+    {
+      "timestamp": "2026-05-15 21:30 WIB",
+      "theme": "CV ditolak terus karena pengalaman ditulis terlalu generik",
+      "angle": "CV sering ditolak bukan karena pengalaman kandidat kosong, tapi karena bullet point terlalu generik sehingga recruiter harus menebak value; pengalaman perlu ditulis dengan masalah, aksi, hasil, angka, dan scope yang jelas",
+      "hook": "CV lo ditolak terus?\n\nMungkin masalahnya bukan pengalaman lo.",
+      "keywords": [
+        "CV",
+        "CV ditolak",
+        "recruiter POV",
+        "job search",
+        "value kandidat",
+        "bullet point CV"
+      ],
+      "scheduleId": "6a071c4dcbf965200ba67af0"
+    },
+    {
+      "timestamp": "2026-05-15 21:40 WIB",
+      "theme": "CV ditolak karena terlalu satu untuk semua dan tidak disesuaikan ke jobdesc",
+      "angle": "CV yang sama untuk semua lowongan membuat recruiter sulit melihat relevansi; kandidat perlu menyesuaikan keyword, urutan pengalaman, dan detail yang ditonjolkan berdasarkan jobdesc",
+      "hook": "CV ditolak bukan selalu karena lo kurang pengalaman.\n\nKadang karena CV lo terlalu “satu untuk semua”.",
+      "keywords": [
+        "CV",
+        "CV ditolak",
+        "tailor CV",
+        "jobdesc",
+        "recruiter POV",
+        "job search"
+      ],
+      "scheduleId": "6a072067cbf965200ba6d5e6"
+    }
+  ]
+}
